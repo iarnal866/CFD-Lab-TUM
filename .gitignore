@@ -1,0 +1,25 @@
+# Ignore build and cache directories
+/*build*/
+/*cache*/
+/*local*/
+
+# Ignore output files and logs
+*_Output
+*.vtk
+*.exe
+*~
+*.log
+*.DS_STORE
+CMakeFiles
+Makefile
+doxygen_doc
+compile_commands.json
+.clangd
+*.srctrlbm
+*.srctrldb
+*.srctrlprj
+.idea
+cmake-build-*
+*.sw*
+*.vscode/
+venv/
